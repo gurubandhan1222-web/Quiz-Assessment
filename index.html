@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <h1>Quiz Application</h1>
+
+
+        <!-- QUESTION 1 -->
+        <div class="quiz-box">
+
+            <h2>1. What is the full form of HTML?</h2>
+
+            <div class="options">
+
+                <button class="option" data-correct="true">
+                    Hyper Text Markup Language
+                </button>
+
+                <button class="option" data-correct="false">
+                    High Text Machine Language
+                </button>
+
+                <button class="option" data-correct="false">
+                    Hyperlink Text Markup Language
+                </button>
+
+                <button class="option" data-correct="false">
+                    Hyper Tool Markup Language
+                </button>
+
+            </div>
+
+            <div class="result"></div>
+
+        </div>
+
+
+        <!-- QUESTION 2 -->
+        <div class="quiz-box">
+
+            <h2>2. Which language is used to style a web page?</h2>
+
+            <div class="options">
+
+                <button class="option" data-correct="false">
+                    HTML
+                </button>
+
+                <button class="option" data-correct="true">
+                    CSS
+                </button>
+
+                <button class="option" data-correct="false">
+                    Python
+                </button>
+
+                <button class="option" data-correct="false">
+                    C++
+                </button>
+
+            </div>
+
+            <div class="result"></div>
+
+        </div>
+
+
+        <!-- QUESTION 3 -->
+        <div class="quiz-box">
+
+            <h2>3. Which tag is used to create a hyperlink in HTML?</h2>
+
+            <div class="options">
+
+                <button class="option" data-correct="false">
+                    &lt;p&gt;
+                </button>
+
+                <button class="option" data-correct="false">
+                    &lt;img&gt;
+                </button>
+
+                <button class="option" data-correct="true">
+                    &lt;a&gt;
+                </button>
+
+                <button class="option" data-correct="false">
+                    &lt;h1&gt;
+                </button>
+
+            </div>
+
+            <div class="result"></div>
+
+        </div>
+
+
+        <!-- QUESTION 4 -->
+        <div class="quiz-box">
+
+            <h2>4. Which language is mainly used to add interactivity to a web page?</h2>
+
+            <div class="options">
+
+                <button class="option" data-correct="false">
+                    HTML
+                </button>
+
+                <button class="option" data-correct="false">
+                    CSS
+                </button>
+
+                <button class="option" data-correct="true">
+                    JavaScript
+                </button>
+
+                <button class="option" data-correct="false">
+                    SQL
+                </button>
+
+            </div>
+
+            <div class="result"></div>
+
+        </div>
+
+
+        <!-- QUESTION 5 -->
+        <div class="quiz-box">
+
+            <h2>5. Which HTML tag is used to display an image?</h2>
+
+            <div class="options">
+
+                <button class="option" data-correct="false">
+                    &lt;image&gt;
+                </button>
+
+                <button class="option" data-correct="true">
+                    &lt;img&gt;
+                </button>
+
+                <button class="option" data-correct="false">
+                    &lt;picture&gt;
+                </button>
+
+                <button class="option" data-correct="false">
+                    &lt;src&gt;
+                </button>
+
+            </div>
+
+            <div class="result"></div>
+
+        </div>
+
+
+    </div>
+
+
+    <script>
+
+        // Get all quiz boxes
+        const quizBoxes = document.querySelectorAll(".quiz-box");
+
+
+        // Add click event to every quiz box
+        quizBoxes.forEach(function(quizBox) {
+
+            const options = quizBox.querySelectorAll(".option");
+            const result = quizBox.querySelector(".result");
+
+
+            options.forEach(function(option) {
+
+                option.addEventListener("click", function() {
+
+                    // Remove previous colors
+                    options.forEach(function(button) {
+                        button.classList.remove("correct");
+                        button.classList.remove("incorrect");
+                    });
+
+
+                    // Check answer
+                    if (option.dataset.correct === "true") {
+
+                        option.classList.add("correct");
+
+                        result.innerHTML = "✓ Correct Answer!";
+                        result.className = "result correct-message";
+
+                    }
+
+                    else {
+
+                        option.classList.add("incorrect");
+
+                        result.innerHTML = "✗ Incorrect Answer!";
+                        result.className = "result incorrect-message";
+
+                    }
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+
+    min-height: 100vh;
+
+    padding: 40px 20px;
+}
+
+
+/* Main Quiz Container */
+
+.quiz-container {
+    width: 700px;
+    max-width: 100%;
+
+    margin: auto;
+
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Quiz Heading */
+
+h1 {
+    text-align: center;
+
+    color: #333;
+
+    font-size: 34px;
+
+    margin-bottom: 35px;
+}
+
+
+/* Individual Question */
+
+.quiz-box {
+    background-color: #f8f9fa;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ddd;
+}
+
+
+/* Question */
+
+.quiz-box h2 {
+    color: #333;
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+
+    line-height: 1.5;
+}
+
+
+/* Options Container */
+
+.options {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+/* Option Buttons */
+
+.option {
+    width: 100%;
+
+    padding: 14px 18px;
+
+    background-color: white;
+
+    color: #333;
+
+    border: 2px solid #3498db;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Hover Effect */
+
+.option:hover {
+    background-color: #3498db;
+
+    color: white;
+
+    transform: translateX(5px);
+}
+
+
+/* Correct Answer */
+
+.option.correct {
+    background-color: #2ecc71;
+
+    border-color: #27ae60;
+
+    color: white;
+}
+
+
+/* Incorrect Answer */
+
+.option.incorrect {
+    background-color: #e74c3c;
+
+    border-color: #c0392b;
+
+    color: white;
+}
+
+
+/* Result Message */
+
+.result {
+    text-align: center;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-top: 18px;
+
+    min-height: 25px;
+}
+
+
+/* Correct Message */
+
+.correct-message {
+    color: #27ae60;
+}
+
+
+/* Incorrect Message */
+
+.incorrect-message {
+    color: #e74c3c;
+}
+
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .quiz-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .quiz-box {
+        padding: 18px;
+    }
+
+    .quiz-box h2 {
+        font-size: 18px;
+    }
+
+    .option {
+        font-size: 15px;
+
+        padding: 12px;
+    }
+}
